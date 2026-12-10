@@ -32,8 +32,8 @@ This project connects my background in market research and business analytics wi
 
 | Publication | Format | Repository Status |
 | --- | --- | --- |
-| The AI Business Brief | 13-page PDF | Awaiting upload |
-| Three Industries, One Pattern — Companion Insert | 2-page PDF | Awaiting upload |
+| [The AI Business Brief](./The_AI_Business_Brief.pdf) | 13-page PDF | Available |
+| [Three Industries, One Pattern — Companion Insert](./AI_Business_Brief_Companion_Insert.pdf) | 2-page PDF | Available |
 | [Artifact Information](./artifact-information.html) | HTML | Available |
 
 ## References
